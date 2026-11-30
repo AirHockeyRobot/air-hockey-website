@@ -1,0 +1,10 @@
+# Shown on Home, Participation and Important Info.
+stages:
+  - name: Qualifying Stage
+    dates: 04. Jan. 2027 - 14. Feb. 2027
+  - name: Simulated Tournament
+    dates: 15. Feb. 2027 - 15. Mar. 2027
+  - name: Real-world Finals
+    dates: 15. Mar. 2027 - 16. Apr. 2027
+registration_ends: 14. Feb. 2027
+note: All deadlines are AoE.

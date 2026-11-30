@@ -1,0 +1,5 @@
+# News items for the home page, newest first. The News section is hidden while this list is empty.
+# Example:
+# - date: 04. Jan. 2027
+#   text: The Qualifying Stage has started! Check the [documentation](/important-info/).
+[]

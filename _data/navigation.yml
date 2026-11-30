@@ -1,0 +1,17 @@
+# Main menu, in order. `url` is relative to the site root.
+- title: Home
+  url: /
+- title: Challenge Details
+  url: /challenge-details/
+- title: Workshop
+  url: /workshop/
+- title: Participation
+  url: /participation/
+- title: Important Info
+  url: /important-info/
+- title: Leaderboard
+  url: /leaderboard/
+- title: FAQs
+  url: /faqs/
+- title: Acknowledgements
+  url: /acknowledgements/

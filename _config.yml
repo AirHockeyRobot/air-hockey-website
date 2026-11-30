@@ -1,0 +1,23 @@
+title: Robot Air Hockey Challenge 2027
+short_title: Air Hockey Challenge '27
+description: >-
+  The Robot Air Hockey Challenge provides a platform for researchers in the field of
+  robot learning to interact with each other on a realistic robotic task.
+contact_email: air-hockey-challenge@robot-learning.net
+
+# Served from a custom domain at the root, so no baseurl.
+# If you serve it from https://<org>.github.io/air-hockey-website/ instead,
+# set baseurl: /air-hockey-website
+url: https://air-hockey-challenge.robot-learning.net
+baseurl: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - docker-compose.yml

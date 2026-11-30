@@ -1,0 +1,16 @@
+{% assign d = site.data.dates %}
+<div class="dates-card">
+  <ol class="timeline">
+    {% for s in d.stages %}
+    <li>
+      <span class="timeline-step">{{ forloop.index }}</span>
+      <div>
+        <strong>{{ s.name }}</strong>
+        <span class="muted">{{ s.dates }}</span>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="deadline"><strong>Registration ends:</strong> <strong>{{ d.registration_ends }}</strong></p>
+  <p class="muted small">{{ d.note }}</p>
+</div>
