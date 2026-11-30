@@ -17,6 +17,7 @@ permalink: /challenge-details/
     </li>
     <li><a href="#deployability">Deployability</a></li>
     <li><a href="#simulator">Simulator</a></li>
+    <li><a href="#dataset">Real-world Dataset</a></li>
   </ul>
 </nav>
 
@@ -106,3 +107,16 @@ The simulator specification of the Robot Air Hockey Challenge is summarized in t
 - **Control Action:**
   - We try to set the simulation as close as possible to the real-world setup. The robot is controlled by torque at 1000 Hz. We use a feed-forward + PD controller to determine the joint torque that tracks the desired joint position and velocity.
   - A 20-step interpolation is required in the agent's adjacent control commands (the agent control frequency is 50 Hz). We provide different types of polynomial interpolation upon requirements.
+
+## Real-world Dataset
+{: #dataset}
+
+We will provide a dataset of two experts playing on the real robot setup. This dataset should help with closing the sim-to-real gap for perception.
+
+The dataset includes:
+
+- **RGB-D:** images from the RGB-D cameras (Stereolabs ZED X)
+- **Puck state**
+- **Robot state**
+- **Constraint violations**
+- **Goal events:** when a goal is scored
