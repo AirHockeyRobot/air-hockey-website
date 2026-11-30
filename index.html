@@ -39,7 +39,7 @@ title: Home
       <p>The Robot Air Hockey Challenge provides a platform for researchers in the field of robot learning to interact with each other on a realistic robotic task. In this competition, teams will design and build their air hockey agents, competing against each other in different subtasks (in simulation) and finally in an entire game (both in simulation and in the real world).</p>
     </div>
     <div class="media media-narrow">
-      <img src="{{ '/assets/img/motivation.gif' | relative_url }}" alt="Two KUKA robot arms playing air hockey on the real table" width="303" height="400" loading="lazy">
+      {% include video.html name="motivation" alt="Two KUKA robot arms playing air hockey on the real table" width=302 height=400 %}
     </div>
   </div>
 </section>
@@ -70,21 +70,21 @@ title: Home
 
     <div class="stages" style="margin-top:40px">
       <article class="stage">
-        <div class="stage-media placeholder" aria-hidden="true">I</div>
+        <div class="stage-media">{% include video.html name="simulation" alt="Simulated air hockey game between two robot arms" width=600 height=450 %}</div>
         <div class="stage-body">
           <h3>Qualifying Stage</h3>
           <p>Date: {{ d.stages[0].dates }}</p>
         </div>
       </article>
       <article class="stage">
-        <div class="stage-media"><img src="{{ '/assets/img/simulation.gif' | relative_url }}" alt="Simulated air hockey game between two robot arms" width="600" height="450" loading="lazy"></div>
+        <div class="stage-media">{% include video.html name="simulation" alt="Simulated air hockey game between two robot arms" width=600 height=450 %}</div>
         <div class="stage-body">
           <h3>Simulated Tournament</h3>
           <p>Date: {{ d.stages[1].dates }}</p>
         </div>
       </article>
       <article class="stage">
-        <div class="stage-media"><img class="contain" src="{{ '/assets/img/realworld.gif' | relative_url }}" alt="Robot arms playing air hockey on the real table" width="303" height="400" loading="lazy"></div>
+        <div class="stage-media">{% include video.html name="realworld" alt="Robot arms playing air hockey on the real table" width=302 height=400 class="contain" %}</div>
         <div class="stage-body">
           <h3>Real-world Finals</h3>
           <p>Date: {{ d.stages[2].dates }}</p>

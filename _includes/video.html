@@ -1,0 +1,11 @@
+{%- comment -%}
+  Looping, muted clip that behaves like a GIF.
+  Usage: {% include video.html name="realworld" alt="..." width=302 height=400 class="contain" %}
+  Expects assets/video/<name>.mp4 and assets/video/<name>-poster.jpg
+{%- endcomment -%}
+<video class="clip {{ include.class }}" autoplay muted loop playsinline preload="metadata"
+  width="{{ include.width }}" height="{{ include.height }}"
+  poster="{{ '/assets/video/' | append: include.name | append: '-poster.jpg' | relative_url }}"
+  aria-label="{{ include.alt }}">
+  <source src="{{ '/assets/video/' | append: include.name | append: '.mp4' | relative_url }}" type="video/mp4">
+</video>

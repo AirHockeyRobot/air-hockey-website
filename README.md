@@ -13,6 +13,8 @@ Source of [air-hockey-challenge.robot-learning.net](https://air-hockey-challenge
 | Organizers                   | `_data/organizers.yml`                 |
 | News on the home page        | `_data/news.yml` (hidden while empty)  |
 | Images                       | `assets/img/`                          |
+| Looping clips (MP4 + poster) | `assets/video/`, embedded with `{% include video.html name="..." %}` |
+| Font (self-hosted Inter)     | `assets/fonts/`                        |
 | Styles                       | `assets/css/style.css`                 |
 
 Every push to `main` is rebuilt and published by GitHub Pages automatically.

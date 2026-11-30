@@ -65,7 +65,7 @@ The challenge is divided into three stages, I. Qualifying, II. Simulated Tournam
 - A match win will accumulate 3 points, a draw will get 1 point, and a loss will get 0 points.
 - The ranking of the Simulated Tournament will be determined by the total score at the end of the stage.
 
-![Simulated air hockey game between two robot arms]({{ '/assets/img/simulation.gif' | relative_url }})
+{% include video.html name="simulation" alt="Simulated air hockey game between two robot arms" width=600 height=450 %}
 
 ### III. Real-world Finals
 {: #real-world-finals}
@@ -75,7 +75,7 @@ The challenge is divided into three stages, I. Qualifying, II. Simulated Tournam
 - The ranking of the Real-world Finals will be determined by the outcome of these matches. The prize money will be determined according to this ranking.
 - The game rules will be identical to the Simulated Tournament.
 
-![Robot arms playing air hockey on the real table]({{ '/assets/img/realworld.gif' | relative_url }}){: width="303" }
+{% include video.html name="realworld" alt="Robot arms playing air hockey on the real table" width=302 height=400 class="narrow" %}
 
 ## Deployability
 {: #deployability}
