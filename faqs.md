@@ -6,7 +6,7 @@ permalink: /faqs/
 
 <details class="faq" open>
   <summary>Q: Do I need experience with real robots to participate in this challenge?</summary>
-  <div class="faq-a"><p>A: Real robot experience is not required. The challenge is specifically designed for machine learning practitioners.</p></div>
+  <div class="faq-a"><p>A: Real robot experience is not required. The challenge is also designed for machine learning practitioners.</p></div>
 </details>
 
 <details class="faq">

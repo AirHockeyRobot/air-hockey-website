@@ -33,10 +33,17 @@ title: Home
   <div class="container split">
     <div>
       <h2>Motivation</h2>
-      <p>Closing the reality gap is one of the most important research directions toward true embodied intelligence. To reach this objective and deploy learning algorithms on a robot operating in the real world, we need to consider various practical issues: disturbances, observation noise, safety, model mismatch, delays, actuator limitations, physical feasibility, limited real-world interactions, etc.</p>
-      <p>In previous editions, the state of the puck was provided by a motion capture system. The 2027 edition is perception-based: each side of the table is equipped with an RGB-D camera (Stereolabs ZED X), and agents must perceive the game through it. Teams therefore have to close the loop from pixels to actions, estimating the puck state from noisy, delayed visual observations while still reacting fast enough to play a highly dynamic game.</p>
-      <p>In addition, we also expect intelligent robots to be reactive in dynamic environments, achieving fast and agile movements and long-horizon planning capabilities.</p>
       <p>The Robot Air Hockey Challenge provides a platform for researchers in the field of robot learning to interact with each other on a realistic robotic task. In this competition, teams will design and build their air hockey agents, competing against each other in different subtasks (in simulation) and finally in an entire game (both in simulation and in the real world).</p>
+      <p>Closing the reality gap is one of the most important research directions toward true embodied intelligence. To reach this objective and deploy learning algorithms on a robot operating in the real world, we need to consider various practical issues: disturbances, observation noise, safety, model mismatch, delays, actuator limitations, physical feasibility, limited real-world interactions, etc.</p>
+      <p>In previous editions, the state of the puck was provided by a motion capture system. <strong>The 2027 edition is perception-based:</strong> each side of the table is equipped with an RGB-D camera (Stereolabs ZED X), and agents must perceive the game through it. Teams therefore have to close the loop from pixels to actions, estimating the puck state from noisy, delayed visual observations while still reacting fast enough to play a highly dynamic game.</p>
+      <p>In addition, we also expect intelligent robots to be reactive in dynamic environments, achieving fast and agile movements and long-horizon planning capabilities.</p>
+      <p>To support this, participants will be given:</p>
+      <ul>
+        <li><strong>A simulator</strong> of the real robot setup, including the robots, the table, and the RGB-D cameras.</li>
+        <li><strong>Simulated play data</strong> of two humans playing against each other in simulation, with trajectories of robot proprioception, RGB-D images, and the true puck position and velocity.</li>
+        <li><strong>Real-world play data</strong> of two humans playing against each other on the real robot setup, with trajectories of robot proprioception, RGB-D images, and the puck position and velocity from a marker-based motion capture system (see the <a href="{{ '/challenge-details/#dataset' | relative_url }}">Real-world Dataset</a>).</li>
+      </ul>
+      <p>With these resources, teams are free to use whatever method they think fits best, such as motion planning, imitation learning, online reinforcement learning, offline reinforcement learning, inverse reinforcement learning, or combinations thereof.</p>
     </div>
     <div class="media media-narrow">
       {% include video.html name="motivation" alt="Two KUKA robot arms playing air hockey on the real table" width=302 height=400 %}
@@ -48,13 +55,13 @@ title: Home
   <div class="container">
     <h2>In this challenge, participants should develop a robot agent that:</h2>
     <ul class="goals">
-      <li><strong>perceives the game from vision.</strong> <span>The robot should estimate the state of the puck from RGB-D camera images, while being robust to motion blur, occlusions, lighting changes, and sensor noise.</span></li>
-      <li><strong>is robust to environmental disturbances,</strong> <span>such as non-ideal physics models, observation noise, and data loss.</span></li>
-      <li><strong>pushes the limits of the robot's capability.</strong> <span>The robot should hit the puck as fast as possible while dealing with the actuators' limits.</span></li>
-      <li><strong>accomplishes safe and reasonable behavior.</strong> <span>The robot should keep the end-effectors on the table and stay within its boundaries.</span></li>
-      <li><strong>performs dynamic and agile motions.</strong> <span>The robot should be reactive to interact with a highly dynamic environment.</span></li>
-      <li><strong>adapts to the sim-to-real gap</strong> <span>with a limited amount of real system interactions.</span></li>
-      <li><strong>finds both the low-level strategy</strong> <span>to control the mechanical systems and the high-level strategy to win the game.</span></li>
+      <li><strong>Perceives the game from vision.</strong> <span>The robot should estimate the state of the puck from RGB-D camera images, while being robust to motion blur, occlusions, lighting changes, and sensor noise.</span></li>
+      <li><strong>Is robust to environmental disturbances,</strong> <span>such as non-ideal physics models, observation noise, and data loss.</span></li>
+      <li><strong>Pushes the limits of the robot's capability.</strong> <span>The robot should hit the puck as fast as possible while dealing with the actuators' limits.</span></li>
+      <li><strong>Accomplishes safe and reasonable behavior.</strong> <span>The robot should keep the end-effectors on the table and stay within its boundaries.</span></li>
+      <li><strong>Performs dynamic and agile motions.</strong> <span>The robot should be reactive to interact with a highly dynamic environment.</span></li>
+      <li><strong>Adapts to the sim-to-real gap</strong> <span>with a limited amount of real system interactions.</span></li>
+      <li><strong>Finds both the low-level strategy</strong> <span>to control the mechanical systems and the high-level strategy to win the game.</span></li>
     </ul>
   </div>
 </section>
@@ -63,8 +70,13 @@ title: Home
   <div class="container">
     <h2>Challenge Structure</h2>
     <div class="prose" style="max-width:none">
-      <p>The main part of the challenge consists of two simulated stages (Qualifying, Simulated Tournament) and one stage in the real world (Real-world Finals). In the qualifying stage, you will prepare your agent in the environments that are provided to you, which should also be robust and capable of adapting to changes. In the Simulated Tournament, the agents will play against each other in a round-robin fashion in modified simulation environments to mimic the sim-to-real gap. Finally, the first 4 teams will be able to deploy their approach on the real robot in the Real-world Finals.</p>
-      <p>The finalists in the Real-world Finals will be invited to an award ceremony.</p>
+      <p>The main part of the challenge consists of <strong>two simulated stages</strong> (Qualifying, Simulated Tournament) and <strong>one stage in the real world</strong> (Real-world Finals):</p>
+      <ul>
+        <li><strong>Qualifying:</strong> you will prepare your agent in the environments that are provided to you, which should also be robust and capable of adapting to changes.</li>
+        <li><strong>Simulated Tournament:</strong> the agents will play against each other in a round-robin fashion in modified simulation environments to mimic the sim-to-real gap.</li>
+        <li><strong>Real-world Finals:</strong> the first 4 teams will be able to deploy their approach on the real robot.</li>
+      </ul>
+      <p>The finalists in the Real-world Finals will be invited to an award ceremony (possibly at ICRA 2027).</p>
       <p>More information can be found in the <a href="{{ '/challenge-details/' | relative_url }}">Challenge Details</a>.</p>
     </div>
 
