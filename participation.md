@@ -16,7 +16,7 @@ permalink: /participation/
       - Email address
       - LinkedIn account (if available)
 
-   Please **do not** use this mail for technical questions or bug reports. Use the [discussion forum](https://github.com/AirHockeyChallenge/air_hockey_challenge/discussions) instead.
+   Please **do not** use this mail for technical questions or bug reports. Use the discussion forum (coming soon) instead.
 2. By sending the email, you agree to the [privacy statement]({{ '/privacy-statement/' | relative_url }}) and [Huawei user agreement]({{ '/huawei-privacy-notice/' | relative_url }}).
 3. You will receive a confirmation of the registration via Email.
 
