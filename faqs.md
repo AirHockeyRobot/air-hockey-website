@@ -50,7 +50,7 @@ permalink: /faqs/
 
 <details class="faq">
   <summary>Q: What is the deadline for registration to the challenge?</summary>
-  <div class="faq-a"><p>A: The deadline for registration is the end of the qualifying stage (14. Feb. 2027). Registrations will be accepted for all the duration of the qualifying stage.</p></div>
+  <div class="faq-a"><p>A: The deadline for registration is the end of the qualifying stage (15. Mar. 2027, AoE). Registrations will be accepted for all the duration of the qualifying stage.</p></div>
 </details>
 
 <details class="faq">
