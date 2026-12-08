@@ -10,6 +10,6 @@ permalink: /important-info/
 
 ## Useful Links
 
-- **Code:** Coming soon
+- **Code:** [github.com/AirHockeyRobot/air-hockey-challenge-2027](https://github.com/AirHockeyRobot/air-hockey-challenge-2027)
 - **Documentation:** Coming soon
 - **Discussion Forum:** Coming soon
