@@ -5,11 +5,11 @@ description: >-
   robot learning to interact with each other on a realistic robotic task.
 contact_email: air-hockey-challenge@robot-learning.net
 
-# Served from a custom domain at the root, so no baseurl.
-# If you serve it from https://<org>.github.io/air-hockey-website/ instead,
-# set baseurl: /air-hockey-website
-url: https://air-hockey-challenge.robot-learning.net
-baseurl: ""
+# Currently served from GitHub Pages at a sub-path.
+# When the custom domain (air-hockey-challenge.robot-learning.net) is set up,
+# change url to https://air-hockey-challenge.robot-learning.net and baseurl to "".
+url: https://airhockeyrobot.github.io
+baseurl: /air-hockey-website
 
 markdown: kramdown
 kramdown:
