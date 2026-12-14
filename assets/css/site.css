@@ -222,6 +222,15 @@ a.person:hover strong { color: var(--accent-dark); }
 .news li { background: #fff; border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 10px; padding: 14px 18px; }
 .news time { display: block; font-size: .8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 
+/* Participants */
+.table-card { padding: 0; overflow-x: auto; }
+.participants { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.participants th, .participants td { text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border); }
+.participants thead th { background: var(--ice); color: var(--navy-800); font-weight: 600; }
+.participants tbody tr:last-child td { border-bottom: 0; }
+.participants .num { width: 1%; white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) { .participants th, .participants td { padding: 10px 12px; } }
+
 /* ---------- Prose (Markdown pages) ---------- */
 
 .prose { max-width: 780px; }

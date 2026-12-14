@@ -124,12 +124,31 @@ title: Home
   </div>
 </section>
 
-<!--
-  Participants: the section is empty on the Google Site for now.
-  Add team names/logos here once teams register.
--->
-
+{% comment %} Keep the section backgrounds alternating whether or not the Participants section is shown. {% endcomment %}
+{% if site.data.participants.size > 0 %}
 <section class="section">
+  <div class="container">
+    <h2>Participants</h2>
+    <div class="card table-card">
+      <table class="participants">
+        <thead>
+          <tr><th scope="col" class="num">#</th><th scope="col">Team Name</th><th scope="col">Affiliation</th></tr>
+        </thead>
+        <tbody>
+          {% for t in site.data.participants %}
+          <tr><td class="num">{{ forloop.index }}</td><td>{{ t.name | escape }}</td><td>{{ t.affiliation | escape }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+{% assign sponsor_bg = " section-alt" %}{% assign organizers_bg = "" %}
+{% else %}
+{% assign sponsor_bg = "" %}{% assign organizers_bg = " section-alt" %}
+{% endif %}
+
+<section class="section{{ sponsor_bg }}">
   <div class="container">
     <h2>Sponsor</h2>
     <div class="logo-row">
@@ -138,7 +157,7 @@ title: Home
   </div>
 </section>
 
-<section class="section section-alt">
+<section class="section{{ organizers_bg }}">
   <div class="container">
     <h2>Organizers</h2>
     <div class="people">

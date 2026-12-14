@@ -12,6 +12,7 @@ Source of [air-hockey-challenge.robot-learning.net](https://air-hockey-challenge
 | Important dates (all pages)  | `_data/dates.yml`                      |
 | Organizers                   | `_data/organizers.yml`                 |
 | News on the home page        | `_data/news.yml` (hidden while empty)  |
+| Participants on the home page | `_data/participants.yml` (hidden while empty) |
 | Images                       | `assets/img/`                          |
 | Looping clips (MP4 + poster) | `assets/video/`, embedded with `{% include video.html name="..." %}` |
 | Font (self-hosted Inter)     | `assets/fonts/`                        |
