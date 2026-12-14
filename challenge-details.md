@@ -48,7 +48,7 @@ The challenge is divided into three stages, I. Qualifying, II. Simulated Tournam
 - Based on the evaluation, the agents will be categorized into three levels: Deployable, Improvable, and Nondeployable. Only Deployable and Improvable agents are qualified for the tournament stage. Further details about the deployability can be found in [**Deployability**](#deployability) below.
 - The evaluator in the cloud server is modified to simulate different types of real-world problems. These modifications include but are not limited to *disturbances*, *observation noise*, *loss of tracking, model mismatch,* and *imperfect tracking controller*.
 - No report is required.
-- Additional environments will be released to be able to train skills relevant to air hockey (hit, defend, prepare).
+- Additional environments are provided to train skills relevant to air hockey ([hit, defend, prepare](https://air-hockey-challenge-2027.readthedocs.io/en/latest/qualifying.html)).
 - **Registrations to the challenge will be accepted for all the duration of the qualifying stage.**
 
 ### II. Simulated Tournament
@@ -93,7 +93,7 @@ Each deployability metric is assigned one or multiple penalty points based on th
 
 The simulator specification of the Robot Air Hockey Challenge is summarized in the following:
 
-- **Simulator:** MJWarp
+- **Simulator:** [MJLab](https://github.com/mujocolab/mjlab), built on [MuJoCo Warp](https://github.com/google-deepmind/mujoco_warp)
 - **Simulation frequency:** 1000 Hz
 - **Control Frequency:** 50 Hz
 - **Observation:**

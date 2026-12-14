@@ -12,7 +12,7 @@ By using our Service, you are consenting to the collection and use of your infor
 
 The Intelligent Autonomous Systems Group is authorized to modify this Privacy Policy at any time. This may occur without prior notice.
 
-The Intelligent Autonomous Systems Group will post the revised Privacy Policy on the air-hockey-challenge.robot-learning.net website
+The Intelligent Autonomous Systems Group will post the revised Privacy Policy on the air-hockey-challenge.robot-learning.net website.
 
 ## COLLECTION AND USE OF YOUR PERSONAL INFORMATION
 
@@ -107,4 +107,4 @@ Address: Hochschulstr. 10, 64289 Darmstadt, GERMANY
 
 Email: air-hockey-challenge@robot-learning.net
 
-Website: [air-hockey-challenge.robot-learning.net](http://air-hockey-challenge.robot-learning.net/)
+Website: [air-hockey-challenge.robot-learning.net](https://air-hockey-challenge.robot-learning.net/)

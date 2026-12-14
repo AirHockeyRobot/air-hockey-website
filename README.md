@@ -16,7 +16,7 @@ Source of [air-hockey-challenge.robot-learning.net](https://air-hockey-challenge
 | Images                       | `assets/img/`                          |
 | Looping clips (MP4 + poster) | `assets/video/`, embedded with `{% include video.html name="..." %}` |
 | Font (self-hosted Inter)     | `assets/fonts/`                        |
-| Styles                       | `assets/css/style.css`                 |
+| Styles                       | `assets/css/site.css`                  |
 
 Every push to `main` is rebuilt and published by GitHub Pages automatically.
 

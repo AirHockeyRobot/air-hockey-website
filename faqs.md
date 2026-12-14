@@ -50,10 +50,10 @@ permalink: /faqs/
 
 <details class="faq">
   <summary>Q: What is the deadline for registration to the challenge?</summary>
-  <div class="faq-a"><p>A: The deadline for registration is the end of the qualifying stage (15. Mar. 2027, AoE). Registrations will be accepted for all the duration of the qualifying stage.</p></div>
+  <div class="faq-a"><p>A: The deadline for registration is the end of the qualifying stage: {{ site.data.dates.registration_ends }}. Registrations will be accepted for all the duration of the qualifying stage.</p></div>
 </details>
 
 <details class="faq">
   <summary>Q: Which software is necessary for this challenge? Can I have more information about this software?</summary>
-  <div class="faq-a"><p>A: The simulation environments are implemented using MJWarp. You can find the documentation of MJWarp <a href="https://mujoco.readthedocs.io/en/latest/mjwarp/">here</a>.</p></div>
+  <div class="faq-a"><p>A: The simulation environments are implemented using MJLab, which is built on MuJoCo Warp (MJWarp). You can find the documentation of MJLab <a href="https://mujocolab.github.io/mjlab/">here</a> and of MuJoCo Warp <a href="https://mujoco.readthedocs.io/en/latest/mjwarp/">here</a>.</p></div>
 </details>
